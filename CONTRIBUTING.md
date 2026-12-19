@@ -24,10 +24,11 @@ them if they are not there yet, and brings `dev`'s `main` up to date. If a
 clone fails, say because you are offline, the container still starts; once
 you are online, run that script again, then
 [bin/install/backlog.bash](bin/install/backlog.bash), which installs the
-version `dev` pins and is skipped when a clone fails. The container points the
-`backlog` CLI at the tracker through `BACKLOG_CWD`. In the tracker, this
-repo's `project` value is `plcc-ng-demo`. Old plcc-ng-demo issue numbers still
-resolve at +800: `#3` is `CR-803`.
+version `dev` pins and is skipped when a clone fails. If only that install
+fails, say offline after a rebuild, rerun just that script. The container
+points the `backlog` CLI at the tracker through `BACKLOG_CWD`. In the
+tracker, this repo's `project` value is `plcc-ng-demo`. Old plcc-ng-demo issue
+numbers still resolve at +800: `#3` is `CR-803`.
 
 You push from inside the container, through `gh`, with a token of your own
 (in a Codespace, with the token GitHub gives it). A checkout whose `origin` is
